@@ -1,0 +1,74 @@
+[
+  {
+    "product": "Logitech G502 HERO",
+    "file": "/images/g502-hero.webp",
+    "source": "https://cdn.cimri.io/image/1200x1200/logitech-g502-hero-gaming-mouse_281381099.jpg",
+    "method": "direct"
+  },
+  {
+    "product": "Razer DeathAdder V2",
+    "file": "/images/deathadder-v2.webp",
+    "source": "https://tcsgrenada.net/image/cache/catalog/img_2_22_22/Razer-DeathAdder-V2-Gaming-Mouse-20K-DPI-Optical-Sensor-2nd-Gen-Faster-Optical-Switch-Chroma-RGB-Lighting-8-Programmable-Buttons-Rubberized-Side-Grips-Ergonomic-Design-1000x1000.jpg",
+    "method": "direct"
+  },
+  {
+    "product": "Logitech G305 LIGHTSPEED",
+    "file": "/images/g305.webp",
+    "source": "https://resource.logitechg.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g305/2025-update/g305-lightspeed-mouse-top-angle-white-gallery-1.png",
+    "method": "product page"
+  },
+  {
+    "product": "Keychron K2",
+    "file": "/images/keychron-k2.webp",
+    "source": "https://mks.blr1.cdn.digitaloceanspaces.com/uploads/2021/03/K2-LED_RGB-jpeg.webp",
+    "method": "direct"
+  },
+  {
+    "product": "Royal Kludge RK61",
+    "file": "/images/rk61.webp",
+    "source": "https://www.shutterstock.com/shutterstock/photos/2750135429/display_1500/stock-vector-school-building-line-drawing-educational-architecture-sketch-clock-tower-facade-symmetrical-2750135429.jpg",
+    "method": "search fallback - verify manually"
+  },
+  {
+    "product": "Ajazz AK820 Pro",
+    "file": "/images/ak820-pro.webp",
+    "source": "https://down-id.img.susercontent.com/file/id-11134207-7r98u-m0049q8ejy72e6",
+    "method": "search fallback - verify manually"
+  },
+  {
+    "product": "LG UltraGear 24GN60R",
+    "file": "/images/lg-24gn60r.webp",
+    "source": "https://www.lg.com/content/dam/channel/wcms/pe/images/monitores/24gn60r-b_awf_espr_pe_c/gallery/MZ-01.jpg",
+    "method": "direct"
+  },
+  {
+    "product": "ASUS TUF Gaming VG27AQ",
+    "file": "/images/asus-vg27aq.webp",
+    "source": "https://www.asus.com/media/global/gallery/ddcqh7fg9nnzj1y1_setting_xxx_0_90_end_2000.png",
+    "method": "product page"
+  },
+  {
+    "product": "AOC 24G2SP",
+    "file": "/images/aoc-24g2sp.webp",
+    "source": "https://cdn.sanity.io/images/hf5b3axp/production/d711ca9aaf71f961f8ab64eff8d6624d4d532839-3840x3840.png?w=1200&q=75&auto=format",
+    "method": "product page"
+  },
+  {
+    "product": "HyperX Cloud II",
+    "file": "/images/hyperx-cloud-ii.webp",
+    "source": "https://i.ytimg.com/vi/xIsCvP1Q40I/maxresdefault.jpg",
+    "method": "search fallback - verify manually"
+  },
+  {
+    "product": "Logitech G435",
+    "file": "/images/logitech-g435.webp",
+    "source": "https://resource.logitechg.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g435/2025/gallery/g435-3qtr-front-left-angle-black-gallery-1.png",
+    "method": "product page"
+  },
+  {
+    "product": "Razer BlackShark V2 X",
+    "file": "/images/blackshark-v2-x.webp",
+    "source": "https://assets3.razerzone.com/nMNvcjjwC7SEc5WWK8yWFmKwxJU=/300x300/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fh87%2Fh82%2F9807445884958%2F240820-Razer-BlackShark-V2-X-500x500.png",
+    "method": "product page"
+  }
+]
