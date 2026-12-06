@@ -4,7 +4,7 @@ export default function ProductCard({ product, dispatch }) {
   return (
     <div className="flex flex-col border p-4 w-60 justify-between">
       <img
-        src={`public/${product.image}`}
+        src={`${product.image}`}
         alt={product.name}
         className="w-full h-40 object-contain mb-2"
       />
