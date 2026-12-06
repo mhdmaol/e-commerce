@@ -12,8 +12,8 @@ export default function NavBar({ value, onChange, onClick, children }) {
           value={value}
           onChange={onChange}
         ></Input>
-        <Button className="flex-1 hover:bg-gray-900" onClick={onClick}>
-          <ShoppingCart className="mx-auto size-5"></ShoppingCart>
+        <Button aria-label="Shopping Cart" className="flex-1 hover:bg-gray-900" onClick={onClick}>
+          <ShoppingCart aria-hidden="true" className="mx-auto size-5"></ShoppingCart>
         </Button>
 
         {children}
