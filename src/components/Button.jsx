@@ -1,6 +1,6 @@
 import { twMerge } from "tailwind-merge";
 
-export default function Button({ children, onClick, props, className }) {
+export default function Button({ children, onClick, props, className, disabled }) {
   return (
     <button
       className={twMerge(
@@ -8,6 +8,7 @@ export default function Button({ children, onClick, props, className }) {
         className,
       )}
       onClick={onClick}
+      disabled={disabled}
       {...props}
     >
       {children}
